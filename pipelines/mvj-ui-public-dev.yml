@@ -1,18 +1,6 @@
 # Continuous integration (CI) triggers cause a pipeline to run whenever you push
 # an update to the specified branches or you push specified tags.
-trigger:
-  batch: true
-  branches:
-    include:
-      - main
-  paths:
-    exclude:
-    - '*release-please*'
-    - '*.md'
-    - '.github/'
-    - 'pipelines/mvj-ui-public-release.yml'
-    - 'pipelines/mvj-ui-public-review.yml'
-    - 'docker-compose*'
+trigger: none # Disabled until further development is scheduled.
 
 # Pull request (PR) triggers cause a pipeline to run whenever a pull request is
 # opened with one of the specified target branches, or when updates are made to
