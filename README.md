@@ -1,3 +1,7 @@
+# Repository is archived
+
+Repository is archived.
+
 # MVJ Public-UI
 
 This is the public user interface that allows citizens and organizations in Helsinki to browse and attend into ongoing
